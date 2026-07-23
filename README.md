@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/sriramkalangi/Problem-solving/tree/master/0007-reverse-integer) |
 | [0043-multiply-strings](https://github.com/sriramkalangi/Problem-solving/tree/master/0043-multiply-strings) |
+| [0050-powx-n](https://github.com/sriramkalangi/Problem-solving/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/sriramkalangi/Problem-solving/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sriramkalangi/Problem-solving/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/sriramkalangi/Problem-solving/tree/master/0070-climbing-stairs) |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/sriramkalangi/Problem-solving/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/sriramkalangi/Problem-solving/tree/master/0231-power-of-two) |
 ## Simulation
 |  |
