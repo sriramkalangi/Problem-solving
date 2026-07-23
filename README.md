@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/sriramkalangi/Problem-solving/tree/master/0007-reverse-integer) |
+| [0043-multiply-strings](https://github.com/sriramkalangi/Problem-solving/tree/master/0043-multiply-strings) |
 | [0066-plus-one](https://github.com/sriramkalangi/Problem-solving/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sriramkalangi/Problem-solving/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/sriramkalangi/Problem-solving/tree/master/0070-climbing-stairs) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/sriramkalangi/Problem-solving/tree/master/0043-multiply-strings) |
 | [0258-add-digits](https://github.com/sriramkalangi/Problem-solving/tree/master/0258-add-digits) |
 ## Number Theory
 |  |
@@ -44,4 +46,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/sriramkalangi/Problem-solving/tree/master/0066-plus-one) |
+## String
+|  |
+| ------- |
+| [0043-multiply-strings](https://github.com/sriramkalangi/Problem-solving/tree/master/0043-multiply-strings) |
 <!---LeetCode Topics End-->
