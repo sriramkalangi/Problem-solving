@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/sriramkalangi/Problem-solving/tree/master/0168-excel-sheet-column-title) |
 | [0231-power-of-two](https://github.com/sriramkalangi/Problem-solving/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/sriramkalangi/Problem-solving/tree/master/0258-add-digits) |
+| [0263-ugly-number](https://github.com/sriramkalangi/Problem-solving/tree/master/0263-ugly-number) |
 ## Bit Manipulation
 |  |
 | ------- |
