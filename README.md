@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/sriramkalangi/Problem-solving/tree/master/0004-median-of-two-sorted-arrays) |
 | [0069-sqrtx](https://github.com/sriramkalangi/Problem-solving/tree/master/0069-sqrtx) |
 ## Dynamic Programming
 |  |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/sriramkalangi/Problem-solving/tree/master/0004-median-of-two-sorted-arrays) |
 | [0066-plus-one](https://github.com/sriramkalangi/Problem-solving/tree/master/0066-plus-one) |
 ## String
 |  |
@@ -57,4 +59,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/sriramkalangi/Problem-solving/tree/master/0043-multiply-strings) |
 | [0168-excel-sheet-column-title](https://github.com/sriramkalangi/Problem-solving/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/sriramkalangi/Problem-solving/tree/master/0171-excel-sheet-column-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/sriramkalangi/Problem-solving/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
