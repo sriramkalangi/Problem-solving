@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/sriramkalangi/Problem-solving/tree/master/0043-multiply-strings) |
 | [0168-excel-sheet-column-title](https://github.com/sriramkalangi/Problem-solving/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/sriramkalangi/Problem-solving/tree/master/0171-excel-sheet-column-number) |
+| [3517-smallest-palindromic-rearrangement-i](https://github.com/sriramkalangi/Problem-solving/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -68,4 +69,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sriramkalangi/Problem-solving/tree/master/0001-two-sum) |
+## Sorting
+|  |
+| ------- |
+| [3517-smallest-palindromic-rearrangement-i](https://github.com/sriramkalangi/Problem-solving/tree/master/3517-smallest-palindromic-rearrangement-i) |
+## Counting Sort
+|  |
+| ------- |
+| [3517-smallest-palindromic-rearrangement-i](https://github.com/sriramkalangi/Problem-solving/tree/master/3517-smallest-palindromic-rearrangement-i) |
 <!---LeetCode Topics End-->
