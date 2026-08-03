@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/sriramkalangi/Problem-solving/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/sriramkalangi/Problem-solving/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/sriramkalangi/Problem-solving/tree/master/0263-ugly-number) |
+| [0877-stone-game](https://github.com/sriramkalangi/Problem-solving/tree/master/0877-stone-game) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/sriramkalangi/Problem-solving/tree/master/0070-climbing-stairs) |
+| [0877-stone-game](https://github.com/sriramkalangi/Problem-solving/tree/master/0877-stone-game) |
 ## Memoization
 |  |
 | ------- |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/sriramkalangi/Problem-solving/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/sriramkalangi/Problem-solving/tree/master/0004-median-of-two-sorted-arrays) |
 | [0066-plus-one](https://github.com/sriramkalangi/Problem-solving/tree/master/0066-plus-one) |
+| [0877-stone-game](https://github.com/sriramkalangi/Problem-solving/tree/master/0877-stone-game) |
 ## String
 |  |
 | ------- |
@@ -83,4 +86,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/sriramkalangi/Problem-solving/tree/master/0344-reverse-string) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/sriramkalangi/Problem-solving/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
