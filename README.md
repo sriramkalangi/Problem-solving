@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/sriramkalangi/Problem-solving/tree/master/0043-multiply-strings) |
+| [0058-length-of-last-word](https://github.com/sriramkalangi/Problem-solving/tree/master/0058-length-of-last-word) |
 | [0168-excel-sheet-column-title](https://github.com/sriramkalangi/Problem-solving/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/sriramkalangi/Problem-solving/tree/master/0171-excel-sheet-column-number) |
 | [0344-reverse-string](https://github.com/sriramkalangi/Problem-solving/tree/master/0344-reverse-string) |
