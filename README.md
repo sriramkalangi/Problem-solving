@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/sriramkalangi/Problem-solving/tree/master/0004-median-of-two-sorted-arrays) |
 | [0066-plus-one](https://github.com/sriramkalangi/Problem-solving/tree/master/0066-plus-one) |
 | [0877-stone-game](https://github.com/sriramkalangi/Problem-solving/tree/master/0877-stone-game) |
+| [3731-find-missing-elements](https://github.com/sriramkalangi/Problem-solving/tree/master/3731-find-missing-elements) |
 ## String
 |  |
 | ------- |
@@ -74,10 +75,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sriramkalangi/Problem-solving/tree/master/0001-two-sum) |
+| [3731-find-missing-elements](https://github.com/sriramkalangi/Problem-solving/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
 | ------- |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/sriramkalangi/Problem-solving/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3731-find-missing-elements](https://github.com/sriramkalangi/Problem-solving/tree/master/3731-find-missing-elements) |
 ## Counting Sort
 |  |
 | ------- |
