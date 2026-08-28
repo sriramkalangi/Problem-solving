@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/sriramkalangi/Problem-solving/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/sriramkalangi/Problem-solving/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/sriramkalangi/Problem-solving/tree/master/0258-add-digits) |
+| [1920-build-array-from-permutation](https://github.com/sriramkalangi/Problem-solving/tree/master/1920-build-array-from-permutation) |
 ## Number Theory
 |  |
 | ------- |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/sriramkalangi/Problem-solving/tree/master/0004-median-of-two-sorted-arrays) |
 | [0066-plus-one](https://github.com/sriramkalangi/Problem-solving/tree/master/0066-plus-one) |
 | [0877-stone-game](https://github.com/sriramkalangi/Problem-solving/tree/master/0877-stone-game) |
+| [1920-build-array-from-permutation](https://github.com/sriramkalangi/Problem-solving/tree/master/1920-build-array-from-permutation) |
 | [3731-find-missing-elements](https://github.com/sriramkalangi/Problem-solving/tree/master/3731-find-missing-elements) |
 ## String
 |  |
