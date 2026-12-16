@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/sriramkalangi/Problem-solving/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/sriramkalangi/Problem-solving/tree/master/0171-excel-sheet-column-number) |
 | [0344-reverse-string](https://github.com/sriramkalangi/Problem-solving/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/sriramkalangi/Problem-solving/tree/master/0345-reverse-vowels-of-a-string) |
 | [0709-to-lower-case](https://github.com/sriramkalangi/Problem-solving/tree/master/0709-to-lower-case) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/sriramkalangi/Problem-solving/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Divide and Conquer
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sriramkalangi/Problem-solving/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/sriramkalangi/Problem-solving/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/sriramkalangi/Problem-solving/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/sriramkalangi/Problem-solving/tree/master/0345-reverse-vowels-of-a-string) |
 ## Game Theory
 |  |
 | ------- |
