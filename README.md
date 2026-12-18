@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/sriramkalangi/Problem-solving/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/sriramkalangi/Problem-solving/tree/master/0004-median-of-two-sorted-arrays) |
 | [0066-plus-one](https://github.com/sriramkalangi/Problem-solving/tree/master/0066-plus-one) |
+| [0217-contains-duplicate](https://github.com/sriramkalangi/Problem-solving/tree/master/0217-contains-duplicate) |
 | [0877-stone-game](https://github.com/sriramkalangi/Problem-solving/tree/master/0877-stone-game) |
 | [1920-build-array-from-permutation](https://github.com/sriramkalangi/Problem-solving/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/sriramkalangi/Problem-solving/tree/master/1929-concatenation-of-array) |
@@ -91,10 +92,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sriramkalangi/Problem-solving/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/sriramkalangi/Problem-solving/tree/master/0217-contains-duplicate) |
 | [3731-find-missing-elements](https://github.com/sriramkalangi/Problem-solving/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/sriramkalangi/Problem-solving/tree/master/0217-contains-duplicate) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/sriramkalangi/Problem-solving/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3731-find-missing-elements](https://github.com/sriramkalangi/Problem-solving/tree/master/3731-find-missing-elements) |
 ## Counting Sort
