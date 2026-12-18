@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/sriramkalangi/Problem-solving/tree/master/0004-median-of-two-sorted-arrays) |
 | [0069-sqrtx](https://github.com/sriramkalangi/Problem-solving/tree/master/0069-sqrtx) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/sriramkalangi/Problem-solving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/sriramkalangi/Problem-solving/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/sriramkalangi/Problem-solving/tree/master/0004-median-of-two-sorted-arrays) |
 | [0066-plus-one](https://github.com/sriramkalangi/Problem-solving/tree/master/0066-plus-one) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/sriramkalangi/Problem-solving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/sriramkalangi/Problem-solving/tree/master/0217-contains-duplicate) |
 | [0877-stone-game](https://github.com/sriramkalangi/Problem-solving/tree/master/0877-stone-game) |
 | [1920-build-array-from-permutation](https://github.com/sriramkalangi/Problem-solving/tree/master/1920-build-array-from-permutation) |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sriramkalangi/Problem-solving/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/sriramkalangi/Problem-solving/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/sriramkalangi/Problem-solving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/sriramkalangi/Problem-solving/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/sriramkalangi/Problem-solving/tree/master/0345-reverse-vowels-of-a-string) |
 ## Game Theory
