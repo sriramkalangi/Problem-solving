@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/sriramkalangi/Problem-solving/tree/master/0263-ugly-number) |
 | [0509-fibonacci-number](https://github.com/sriramkalangi/Problem-solving/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/sriramkalangi/Problem-solving/tree/master/0877-stone-game) |
+| [2235-add-two-integers](https://github.com/sriramkalangi/Problem-solving/tree/master/2235-add-two-integers) |
 ## Bit Manipulation
 |  |
 | ------- |
