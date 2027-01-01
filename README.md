@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/sriramkalangi/Problem-solving/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/sriramkalangi/Problem-solving/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/sriramkalangi/Problem-solving/tree/master/0171-excel-sheet-column-number) |
+| [0202-happy-number](https://github.com/sriramkalangi/Problem-solving/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/sriramkalangi/Problem-solving/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/sriramkalangi/Problem-solving/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/sriramkalangi/Problem-solving/tree/master/0263-ugly-number) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sriramkalangi/Problem-solving/tree/master/0001-two-sum) |
+| [0202-happy-number](https://github.com/sriramkalangi/Problem-solving/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/sriramkalangi/Problem-solving/tree/master/0217-contains-duplicate) |
 | [3731-find-missing-elements](https://github.com/sriramkalangi/Problem-solving/tree/master/3731-find-missing-elements) |
 ## Sorting
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sriramkalangi/Problem-solving/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/sriramkalangi/Problem-solving/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sriramkalangi/Problem-solving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/sriramkalangi/Problem-solving/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/sriramkalangi/Problem-solving/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/sriramkalangi/Problem-solving/tree/master/0345-reverse-vowels-of-a-string) |
 ## Game Theory
@@ -139,4 +142,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sriramkalangi/Problem-solving/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/sriramkalangi/Problem-solving/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
